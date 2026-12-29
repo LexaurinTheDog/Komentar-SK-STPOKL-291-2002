@@ -156,6 +156,11 @@ Odseky 3 až 6 vymedzujú likviditu Štátnej pokladnice (schopnosť splácať z
 
 Príklad: Mestská akciová spoločnosť nie je klientom zo zákona. Ak by mala záujem viesť účty v Štátnej pokladnici, mohla by tak urobiť len podľa písmena l) alebo m) po písomnom súhlase ministerstva a uzavretí dohody.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/12/2018](https://obcan.justice.sk/content/public/item/b7a3ce7b-0a46-43cf-aae8-a15c1349e91a) — 24. 7. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-12-2018.md)
+  > „Z ustanovení zákona o správe majetku štátu v spojení so zákonom o rozpočtových pravidlách verejnej správy vyplýva, že verejné prostriedky sú peňažnými prostriedkami štátu. I preto, ak vykonávanie verejného zdravotného poistenia je činnosť vo verejnom záujme, pri ktorej sa hospodári s verejnými prostriedkami (§ 2 ods. 2 zákona o zdravotnom poistení), tieto prostriedky sú majetkom štátu, len ich správa bola zákonom zverená inému subjektu zdravotnej poisťovni. Zdravotná poisťovňa je z tohto dôvodu povinne klientom Štátnej pokladnice podľa § 2a ods. 1 písm. e) zákona č. 291/2002 Z. z.“
+
 #### DRUHÁ ČASŤ — POSTAVENIE A PÔSOBNOSŤ MINISTERSTVA V SYSTÉME ŠTÁTNEJ POKLADNICE
 
 ### § 2b
